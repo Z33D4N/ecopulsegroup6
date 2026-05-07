@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoPulse Dashboard</title>
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom dark mode styles (since CDN doesn't include dark variants by default) -->
+    <style>
+      html.dark {
+        background-color: #111827;
+        color: #ffffff;
+      }
+      html.light {
+        background-color: #f9fafb;
+        color: #111827;
+      }
+      body {
+        transition: background-color 0.3s, color 0.3s;
+      }
+      /* Ensure cards and containers also transition */
+      * {
+        transition-property: background-color, border-color, color, fill, stroke;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: 300ms;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
